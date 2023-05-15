@@ -1,3 +1,7 @@
 # Biblioteca de PLN para Português
 
-#  Requisitos de Usuário
+# Objetivos
+
+# Funcionalidades
+
+# Componentes/Módulos
