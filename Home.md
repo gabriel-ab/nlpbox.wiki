@@ -45,6 +45,6 @@ Os objetivos abaixam são desejáveis para a biblioteca, todavia são secundári
 
 > **DEFINE O QUE É POSSÍVEL DE FAZER COM A BIBLIOTECA**
 
-# Componentes/Módulos
+# Componentes
 
 > **QUAIS SEPARAÇÕES LÓGICAS?** 
