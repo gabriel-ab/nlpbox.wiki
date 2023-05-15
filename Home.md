@@ -1,4 +1,4 @@
-# Biblioteca de PLN para Português
+# Biblioteca de PLN para Português (nlpbox)
 
 # Objetivos
 
